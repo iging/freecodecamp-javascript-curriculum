@@ -73,8 +73,8 @@ This repository documents my journey through the freeCodeCamp JavaScript Algorit
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/akosikhada/javascript-algorithms-and-data-structures-freecodecamp.git
-   cd javascript-algorithms-and-data-structures-freecodecamp
+   git clone https://github.com/iging/freecodecamp-javascript-curriculum.git
+   cd freecodecamp-javascript-curriculum
    ```
 2. **Navigate to a project directory:**
    - For example: `cd "#03 - ROLE PLAYING GAME"`
