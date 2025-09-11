@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #1c1f26, #2a2e38);
+  color: #f1f1f1;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #2a2e38;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  width: 350px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background-color: #1f2229;
+  color: #f1f1f1;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #4aa8ff;
+  outline: none;
+  background-color: #262a33;
+}
+
+button#purchase-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #4aa8ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button#purchase-btn:hover {
+  background-color: #2f90e0;
+}
+
+.change-due {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  color: #d6d6d6;
+  white-space: pre-line;
+  font-weight: 500;
+}
