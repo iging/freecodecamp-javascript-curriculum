@@ -20,8 +20,8 @@ This repository documents my journey through the freeCodeCamp JavaScript Algorit
 | 1   | Palindrome Checker         | ✅     | String manipulation, algorithmic thinking |
 | 2   | Roman Numeral Converter    | ✅     | Algorithmic thinking, number systems      |
 | 3   | Telephone Number Validator | ✅     | Regular expressions, pattern matching     |
-| 4   | Cash Register              | ⏳     | Currency handling, algorithmic thinking   |
-| 5   | Pokemon Search App         | ⏳     | API interaction, asynchronous programming |
+| 4   | Cash Register              | ✅     | Currency handling, algorithmic thinking   |
+| 5   | RPG Creature Search App    | ⏳     | API interaction, asynchronous programming |
 
 ---
 
@@ -55,9 +55,9 @@ This repository documents my journey through the freeCodeCamp JavaScript Algorit
 | 14  | Statistics Calculator           | ✅     | Array methods, statistics, chaining          |
 | 15  | Spreadsheet                     | ✅     | Expression parsing, data structures          |
 | 16  | Shopping Cart                   | ✅     | OOP, classes, e-commerce logic               |
-| 17  | PlatFormer Game                 | ⏳     | OOP, inheritance, game development           |
-| 18  | Dice Game                       | ⏳     | Game state, UI updates, algorithmic thinking |
-| 19  | fCC Authors Page                | ⏳     | API, fetch, async/await, pagination          |
+| 17  | PlatFormer Game                 | ✅     | OOP, inheritance, game development           |
+| 18  | Dice Game                       | ✅     | Game state, UI updates, algorithmic thinking |
+| 19  | fCC Authors Page                | ✅     | API, fetch, async/await, pagination          |
 | 20  | fCC Forum Leaderboard           | ⏳     | Promises, async/await, error handling        |
 
 ---
