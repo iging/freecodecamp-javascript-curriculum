@@ -58,7 +58,7 @@ This repository documents my journey through the freeCodeCamp JavaScript Algorit
 | 17  | PlatFormer Game                 | ✅     | OOP, inheritance, game development           |
 | 18  | Dice Game                       | ✅     | Game state, UI updates, algorithmic thinking |
 | 19  | fCC Authors Page                | ✅     | API, fetch, async/await, pagination          |
-| 20  | fCC Forum Leaderboard           | ⏳     | Promises, async/await, error handling        |
+| 20  | fCC Forum Leaderboard           | ✅     | Promises, async/await, error handling        |
 
 ---
 
