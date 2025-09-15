@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Creature Search</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <h1 class="app-title">Creature Codex</h1>
+        </header>
+
+        <section class="search-section">
+            <form class="search-form" id="search-form">
+                <label for="search-input" class="visually-hidden">Search for creature</label>
+                <input type="text" id="search-input" required placeholder="Enter creature name or ID..." />
+                <button type="submit" id="search-button">Search</button>
+            </form>
+        </section>
+
+        <article class="creature-card" aria-labelledby="creature-name">
+            <header class="creature-header">
+                <h2 id="creature-name">Name: —</h2>
+                <span id="creature-id" aria-label="Creature ID">#—</span>
+            </header>
+
+            <section class="creature-details">
+                <p id="weight">Weight: —</p>
+                <p id="height">Height: —</p>
+                <div id="types" class="creature-types"></div>
+            </section>
+
+            <section class="creature-stats">
+                <div class="stat"><span>HP:</span> <span id="hp">—</span></div>
+                <div class="stat"><span>Attack:</span> <span id="attack">—</span></div>
+                <div class="stat"><span>Defense:</span> <span id="defense">—</span></div>
+                <div class="stat"><span>Sp. Attack:</span> <span id="special-attack">—</span></div>
+                <div class="stat"><span>Sp. Defense:</span> <span id="special-defense">—</span></div>
+                <div class="stat"><span>Speed:</span> <span id="speed">—</span></div>
+            </section>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
