@@ -21,7 +21,7 @@ This repository documents my journey through the freeCodeCamp JavaScript Algorit
 | 2   | Roman Numeral Converter    | ✅     | Algorithmic thinking, number systems      |
 | 3   | Telephone Number Validator | ✅     | Regular expressions, pattern matching     |
 | 4   | Cash Register              | ✅     | Currency handling, algorithmic thinking   |
-| 5   | RPG Creature Search App    | ⏳     | API interaction, asynchronous programming |
+| 5   | RPG Creature Search App    | ✅     | API interaction, asynchronous programming |
 
 ---
 
